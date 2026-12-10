@@ -1,1 +1,1 @@
-// JavaScript'i hafif tut. Yalnızca gerçekten gerekli etkileşimleri buraya ekle.
+document.addEventListener("DOMContentLoaded",function(){const b=document.querySelector(".menu-toggle");const n=document.querySelector("#main-nav");if(!b||!n)return;b.addEventListener("click",function(){const open=n.classList.toggle("open");b.setAttribute("aria-expanded",String(open));});});
